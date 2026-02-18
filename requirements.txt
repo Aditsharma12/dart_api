@@ -1,0 +1,8 @@
+flask==3.1.0
+flask-cors==5.0.0
+Pillow==11.1.0
+numpy==2.2.3
+opencv-python-headless==4.11.0.86
+cryptography==44.0.1
+scipy==1.15.2
+gunicorn==23.0.0
